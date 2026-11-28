@@ -1,4 +1,5 @@
 #### [Mixture of Experts Explained Visually: How Trillion-Parameter Models Actually Work](https://www.youtube.com/watch?v=9pbyKc8SI6w)
+#### [Mixture of Experts and Looped Transformers from Scratch](https://app.vizuara.ai/courses/the-kernel-engineering-workshop/lesson/lesson_30382356)
 
 ***
 

@@ -38,7 +38,7 @@
 
 ***
 
-$\frac{\text{max}(\lvert x \rvert)}{2^{b-1}-1}$
+* NOTE: Range is within ${-2^{b-1}-1}$ to -${+2^{b-1}-1}
 
 
 ***

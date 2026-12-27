@@ -30,6 +30,8 @@
 * FP32 to INT8
 * 0 in FP32 = 0 in INT8
 
+* For a group of weights (the whole matrix, one row, or a small block): scale = largest absolute weight in the group $\div$ top.
+
 |   |  |
 |---|---|
 | scale            | $\frac{\text{max}(\lvert x \rvert)}{2^{(bits - 1)}-1}=\frac{\text{max}(\lvert x \rvert)}{127}$ | 

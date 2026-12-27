@@ -33,7 +33,7 @@
 |   |  |
 |---|---|
 | scale            | $\frac{\text{max}(\lvert x \rvert)}{2^{(bits - 1)}-1}=\frac{\text{max}(\lvert x \rvert)}{127}$ | 
-| Quantiztion (q)  | $\text{round} \bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
+| Stored number = Quantiztion (q)  | $\text{round} \bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
 | Dequantizqation | $q \times scale$ |
 
 ***

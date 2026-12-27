@@ -37,7 +37,7 @@
 
 |   |  |
 |---|---|
-| scale            | $\frac{\text{max}(\lvert x \rvert)}{2^{(bits - 1)}-1}=\frac{\text{max}(\lvert x \rvert)}{127}$ | 
+| scale            | $\frac{\text{max}(\lvert x \rvert)}{2^{(bits - 1)}-1}$ | 
 | Stored number = Quantiztion (q)  | $\text{round} \bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
 | Weight used by GPU = Dequantizqation | $q \times scale$ |
 

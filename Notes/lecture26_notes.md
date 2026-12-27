@@ -35,15 +35,13 @@
   * Stored number $q = round(w \div \text{top})$, a whole number between -top and +top.
   * Weight used by GPU = $q \times \text{scale}$
 
-|   |  |
-|---|---|
-| scale            | $\frac{\text{max}(\lvert x \rvert)}{2^{(bits - 1)}-1}$ | 
-| Stored number = Quantiztion (q)  | $\bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
-| Weight used by GPU = Dequantizqation | $q \times scale$ |
+||   |  |
+|---|---|---|
+|                 | scale              | $\frac{\text{max}(\lvert x \rvert)}{2^{(\text{bits} - 1)}-1}$ | 
+| Quantiztion     | Stored number      | $\bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
+| Dequantizqation | Weight used by GPU | $q \times scale$ |
 
-***
-
-* **NOTE**: Range is within ${\pm(2^{(b-1)}-1)}$
+* **NOTE**: Range is within ${\pm(2^{(\text{bits}-1)}-1)}$
 
 ***
 

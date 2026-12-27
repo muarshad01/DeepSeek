@@ -38,7 +38,7 @@
 
 ***
 
-* NOTE: Range is within ${\pm 2^{b-1}-1}$
+* NOTE: Range is within ${\pm(2^{b-1}-1)}$
 
 
 ***

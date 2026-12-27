@@ -30,7 +30,7 @@
 * FP32 to INT8
 * 0 in FP32 = 0 in INT8
 
-* For a group of weights (the whole matrix, one row, or a small block): scale = largest absolute weight in the group $\div$ top, where top is ${(2^{(bits-1)}-1)}$.
+* For a group of weights (the whole matrix, one row, or a small block): scale = largest absolute weight in the group $\div$ top, where top is ${(2^{(bits-1)}-1)}$. Stored number $q = (w \div top)$
 
 |   |  |
 |---|---|

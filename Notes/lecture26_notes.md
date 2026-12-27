@@ -38,7 +38,7 @@
 ||   |  |
 |---|---|---|
 |                 | scale              | $\frac{\text{max}(\lvert x \rvert)}{2^{(\text{bits} - 1)}-1}$ | 
-| Quantiztion     | Stored number      | $\bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
+| Quantiztion     | Stored number      | $q = \bigg\lceil \frac{x}{scale} \bigg \rceil$ | 
 | Dequantizqation | Weight used by GPU | $q \times scale$ |
 
 * **NOTE**: Range is within ${\pm(2^{(\text{bits}-1)}-1)}$

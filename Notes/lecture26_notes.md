@@ -32,7 +32,7 @@
 
 * For a group of weights (the whole matrix, one row, or a small block):
   * scale = largest absolute weight in the group $\div$ top, where top is ${(2^{(bits-1)}-1)}$.
-  * Stored number $q = (w \div \text{top})$, a whole number between -top and +top.
+  * Stored number $q = \lceil w \div \text{top} \rceil$, a whole number between -top and +top.
   * Weight used by GPU = $q \times \text{scale}$
 
 |   |  |

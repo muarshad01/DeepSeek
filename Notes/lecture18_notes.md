@@ -1,4 +1,11 @@
 #### [Mixture of Experts Explained Visually: How Trillion-Parameter Models Actually Work](https://www.youtube.com/watch?v=9pbyKc8SI6w)
+* DeepSeek-V3 (671B-A37B)
+* Kimi K3 (2.8T-A104B)
+* GLM-5.4 (754B–41B)
+* Qwen4-35B-A3B
+
+***
+
 #### [Mixture of Experts and Looped Transformers from Scratch](https://app.vizuara.ai/courses/the-kernel-engineering-workshop/lesson/lesson_30382356)
 
 ***

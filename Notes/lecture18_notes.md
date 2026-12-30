@@ -6,6 +6,11 @@
 
 ***
 
+* MHA + MLP(FFN; holds about 2/3 of models parameters)
+* MLP (Dense Computations) -> MoE (Sparse executions)
+
+***
+
 #### [Mixture of Experts and Looped Transformers from Scratch](https://app.vizuara.ai/courses/the-kernel-engineering-workshop/lesson/lesson_30382356)
 
 ***

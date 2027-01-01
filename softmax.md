@@ -43,11 +43,9 @@ $$
 ***
 
 #### Variance Issue with increasing dimension
-* $Q \times K^T$ variance can become vary large
+* Why divide by $\sqrt{d_{keys}}$ ?
+* $Q \times K^T$ variance can become vary large. This is not good when we compute gradients ($\frac{\partial L}{\partial W}$) during back-propogation as we want variance to be consistent.
 * Variance scales as $\sqrt{d_{keys}}$
-* We want variance to stay as close to one
-* Why divide by $\sqrt{d_{keys}}$
+* We want variance to stay as close to one, which ensures back-propogation will happen in a seamless manner.
 
 ***
-
-

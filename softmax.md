@@ -42,10 +42,16 @@ $$
 
 ***
 
-#### Variance Issue with increasing dimension
-* Why divide by $\sqrt{d_{keys}}$ ?
-* $Q \times K^T$ variance can become vary large. This is not good when we compute gradients ($\frac{\partial L}{\partial W}$) during back-propogation as we want variance to be consistent.
+#### Why divide by $\sqrt{d_{keys}}$ ?
+* With increasing dimension the variance of $Q \times K^T$ can become vary large. This is not good when we compute gradients ($\frac{\partial L}{\partial W}$) during back-propogation as we want variance to be consistent.
 * Variance scales as $\sqrt{d_{keys}}$
 * We want variance to stay as close to one, which ensures back-propogation will happen in a seamless manner.
+
+***
+
+#### Why we need LN?
+  * LN solves the __problem of internal co-variate shift.__
+  * Everytime a new input sample comes into a NN, if the distribution of those input samples is different then the training becomes very hard.
+  * We want the mean ($$\mu=0$$) and standard-deviation ($$\sigma=1$$) to be same.
 
 ***

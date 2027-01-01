@@ -10,6 +10,8 @@ $$
 ***
 
 ## softmax
+1. Normal softmax
+2. Safe softmx
 
 #### Example: Normal Softmax
 $$
@@ -48,8 +50,4 @@ $$
 
 ***
 
-1. Normal softmax
-2. Safe softmx
-
-*** 
 

@@ -38,6 +38,8 @@ $$
    * Probabilities of a row b/w 0-1
    * Sum of row values sum = 1
 
+***
+
 #### Variance Issue with increasing dimension
 * $Q \times K^T$ variance can become vary large
 * Variance scales as $\sqrt{d_{keys}}$
